@@ -1,16 +1,14 @@
-## Hi there 👋
+# Raj Vansh Bollineni
 
-<!--
-**Vansh4life/Vansh4life** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I’m an Artificial Intelligence undergraduate at UC San Diego. I’m interested in applied machine learning and building tools that make it easier to check what a model actually did.
 
-Here are some ideas to get you started:
+## Selected projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **[Pleural Sight](https://github.com/Adnan-Barwaniwala/Pleural-Sight)** · Team hackathon project. We built a research prototype for comparing follow-up chest X-rays and surfacing disagreements for human review. [Devpost write-up](https://devpost.com/software/pleural-sight)
+- **[LSTM stock prediction](https://doi.org/10.36838/v7i3.22)** · Published research evaluating LSTM performance on Amazon and NASDAQ time-series data.
+- **Pocketify** · Personal finance dashboard built with Firebase, two-factor authentication, and AI-assisted expense insights. Source code is private.
+- **Uber EasyAccess** · Team hackathon project designing a more accessible ride-hailing interface. Advanced to the Asia-Pacific regional finals.
+
+## Experience
+
+At Astronomer, I worked on support tooling, including LLM-generated context for SLA alerts and Snowflake analysis for after-hours support coverage.
