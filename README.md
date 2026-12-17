@@ -8,6 +8,7 @@ I’m an Artificial Intelligence undergraduate at UC San Diego. I’m interested
 - **[LSTM stock prediction](https://terra-docs.s3.us-east-2.amazonaws.com/IJHSR/Articles/volume7-issue3/IJHSR_2025_73_22.pdf)** · Published research evaluating LSTM performance on Amazon and NASDAQ time-series data.
 - **Pocketify** · Personal finance dashboard built with Firebase, two-factor authentication, and AI-assisted expense insights. Source code is private.
 - **Uber EasyAccess** · Team hackathon project designing a more accessible ride-hailing interface. Advanced to the Asia-Pacific regional finals.
+- **Audacity** · Educational video game built in C# to teach science and critical thinking. Beta-tested with students and expanded based on their feedback.
 
 ## Experience
 
